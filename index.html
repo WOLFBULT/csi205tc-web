@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal homepage of YOUR NAME — student of Networking and Distributed Computing, XJTLU.">
+  <title>YOUR NAME · Personal Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-row">
+      <a href="#hero" class="logo">&lt;YN /&gt;</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#network">Network Lab</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="container">
+      <p class="greeting">Hello, I am</p>
+      <h1>YOUR NAME</h1>
+      <p class="typed"><span id="type-text"></span><span class="cursor">|</span></p>
+      <p class="sub">
+        Student of <strong>Networking and Distributed Computing</strong> at XJTLU,
+        exploring how data moves between processes and how clusters compute.
+      </p>
+      <div class="hero-links">
+        <a class="btn" href="#projects">View my work</a>
+        <a class="btn ghost" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Who I am</h3>
+          <p>
+            I am a university student who enjoys building systems: socket
+            applications, web services, distributed data pipelines and machine
+            learning workloads. This page also serves as the subject of a
+            real network analysis experiment — the very page you are reading is
+            delivered to your browser through DNS, TCP, TLS and HTTP.
+          </p>
+        </div>
+        <div class="card">
+          <h3>What I study</h3>
+          <ul>
+            <li>Transport protocols — TCP vs UDP behaviour</li>
+            <li>The MapReduce programming model</li>
+            <li>Hadoop and Apache Spark</li>
+            <li>Machine learning at scale with Spark MLlib</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill"><span>Python</span><div class="bar"><i style="width:90%"></i></div></div>
+        <div class="skill"><span>Java</span><div class="bar"><i style="width:75%"></i></div></div>
+        <div class="skill"><span>HTML / CSS / JavaScript</span><div class="bar"><i style="width:80%"></i></div></div>
+        <div class="skill"><span>Hadoop &amp; Spark</span><div class="bar"><i style="width:70%"></i></div></div>
+        <div class="skill"><span>Wireshark / Network Analysis</span><div class="bar"><i style="width:85%"></i></div></div>
+        <div class="skill"><span>Spark MLlib</span><div class="bar"><i style="width:65%"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects</h2>
+      <p class="section-note">Five coursework artefacts — one distributed-systems learning path.</p>
+      <div class="grid">
+        <article class="card project">
+          <h3>1 · TCP/UDP Video Streaming</h3>
+          <p>Python socket-based video streaming with both TCP and UDP, packet
+             captures in Wireshark, and a measured comparison of latency,
+             jitter and loss.</p>
+        </article>
+        <article class="card project">
+          <h3>2 · This Website &amp; Its Network</h3>
+          <p>Deployed on GitHub Pages and dissected with ping, nslookup,
+             tracert and Wireshark: DNS, TCP handshake, TLS and HTTP/2.</p>
+        </article>
+        <article class="card project">
+          <h3>3 · MapReduce From Scratch</h3>
+          <p>A pure-Python MapReduce engine (map, shuffle &amp; sort, reduce)
+             with parallel mappers and reducers — no frameworks allowed.</p>
+        </article>
+        <article class="card project">
+          <h3>4 · Word Count: Hadoop vs Spark</h3>
+          <p>The same corpus counted twice — Hadoop MapReduce (Java and
+             Streaming) versus Apache Spark — with timing and complexity
+             analysis.</p>
+        </article>
+        <article class="card project">
+          <h3>5 · Machine Learning on Spark MLlib</h3>
+          <p>A full classification workflow on Spark: preprocessing,
+             feature engineering, model training, tuning and evaluation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="network" class="section alt">
+    <div class="container">
+      <h2>Network Lab</h2>
+      <p class="section-note">Live facts about how this page reached you, measured from the server side.</p>
+      <div class="grid facts" id="facts">
+        <div class="card"><h3>Protocol chain</h3><p id="f-protocol">DNS → TCP → TLS → HTTP/2</p></div>
+        <div class="card"><h3>Encryption</h3><p id="f-tls">TLS via HTTPS</p></div>
+        <div class="card"><h3>Hosted on</h3><p id="f-host">GitHub Pages (Fastly CDN)</p></div>
+        <div class="card"><h3>Transport</h3><p id="f-transport">Reliable byte stream (TCP)</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container center">
+      <h2>Contact</h2>
+      <p>GitHub: <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener">YOUR_GITHUB_USERNAME</a></p>
+      <p>Email: <a href="mailto:YOUR.NAME@student.xjtlu.edu.cn">YOUR.NAME@student.xjtlu.edu.cn</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year">2026</span> YOUR NAME · Built for the CSI205TC Networking and Distributed Computing coursework.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
